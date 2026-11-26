@@ -2,13 +2,17 @@
   "default_group": "uncategorized",
   "groups": [],
   "assignments": {
-    "_remote_content/7bfe8881a1a91ea94fc23adaa2a49462fe5a7d194546761a4170ed315d1dd64d.json": "uncategorized",
-    "_remote_content/0a9ac3606b8d2162be42970734401a0ef95eef7d85f40c6f8bef5e14b5ba6c2f.json": "uncategorized",
-    "_remote_content/3f0e6000478da4c3d79b367a9e4d3b7d92753c9c3634c008e1c1a4ec5e192a31.json": "uncategorized",
-    "_includes/comment-thread.html": "uncategorized",
-    "_includes/staticman-comment.html": "uncategorized",
-    "_includes/search.html": "uncategorized",
-    ".gitignore": "uncategorized"
+    "assets/img/avatar-icon.png": "uncategorized",
+    "assets/img/crepe.jpg": "uncategorized",
+    "assets/img/path.jpg": "uncategorized",
+    "assets/img/thumb.png": "uncategorized",
+    "_boring_posts/2009-04-03-apparently-defragging-raid-actually.md": "uncategorized",
+    "_boring_posts/2009-01-14-awesome-cad-for-legos.md": "uncategorized",
+    "_boring_posts/2008-07-24-transparent-command-shell-windows.md": "uncategorized",
+    "_boring_posts/2009-11-05-yet-another-simple-audit-table-approac.md": "uncategorized",
+    ".gitignore": "uncategorized",
+    "assets/search.json": "uncategorized",
+    "_posts/2010-09-10-ms-project-101-for-developers.md": "uncategorized"
   },
   "auto_sync": true
 }

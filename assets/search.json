@@ -1,0 +1,19 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign search_pages = site.html_pages | where_exp: "entry", "entry.title != '{title}'" | where_exp: "entry", "entry.title != '404 - Page not found'" -%}
+{%- assign search_entries = site.posts | concat: search_pages -%}
+[
+{%- for entry in search_entries -%}
+  {%- assign search_title = entry.title | default: entry.excerpt | strip_html | strip | escape -%}
+  {%- capture search_category -%}{% if entry.tags %}{{ entry.tags | join: ', ' }}{% else %}page{% endif %}{%- endcapture -%}
+  {
+    "title": {{ search_title | jsonify }},
+    "desc": {{ search_title | jsonify }},
+    "category": {{ search_category | jsonify }},
+    "url": {{ entry.url | relative_url | jsonify }},
+    "date": {{ entry.date | date: "%B %e, %Y" | default: "January 1, 1970" | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]
