@@ -2,17 +2,8 @@
   "default_group": "uncategorized",
   "groups": [],
   "assignments": {
-    "assets/img/avatar-icon.png": "uncategorized",
-    "assets/img/crepe.jpg": "uncategorized",
-    "assets/img/path.jpg": "uncategorized",
-    "assets/img/thumb.png": "uncategorized",
-    "_boring_posts/2009-04-03-apparently-defragging-raid-actually.md": "uncategorized",
-    "_boring_posts/2009-01-14-awesome-cad-for-legos.md": "uncategorized",
-    "_boring_posts/2008-07-24-transparent-command-shell-windows.md": "uncategorized",
-    "_boring_posts/2009-11-05-yet-another-simple-audit-table-approac.md": "uncategorized",
-    ".gitignore": "uncategorized",
-    "assets/search.json": "uncategorized",
-    "_posts/2010-09-10-ms-project-101-for-developers.md": "uncategorized"
+    "images/uploads/public_share/vivaldi-blue.ico": "uncategorized",
+    "images/uploads/public_share/vivaldi-blue.ico.zip": "uncategorized"
   },
   "auto_sync": true
 }
